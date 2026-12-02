@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update tests/bats digest to 8b3fb25
+      hash: 3b8b59b17104d2c378152a3a5fd88bd54124caaa
+      body: |
+        Update tests/bats
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.1.46
+  title: ""
+  date: 2026-12-02T12:35:57.344Z
+- commits:
     - subject: "upgrade-2.x: don't fail a finished update over the persistent logging
         fix"
       hash: 35d9c868d9854361abfc058a631d91b828d36c48
