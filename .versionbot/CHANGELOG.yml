@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update tests/test_helper/bats-assert digest to 6c54e90
+      hash: 7614c3fcf7bcb30394013124a4145c7660b52a54
+      body: |
+        Update tests/test_helper/bats-assert
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.1.56
+  title: ""
+  date: 2026-12-22T22:19:13.132Z
+- commits:
     - subject: Update tests/test_helper/bats-support digest to 45c8443
       hash: 8a1028216922b0553a1af1d166152e3b89d47c01
       body: |
