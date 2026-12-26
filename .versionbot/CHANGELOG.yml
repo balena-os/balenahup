@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update balena-io/deploy-to-balena-action action to v2.3.6
+      hash: 0bbde5d7118028f89a61c64b39ea11b67c3d3377
+      body: |
+        Update balena-io/deploy-to-balena-action from 2.3.5 to 2.3.6
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.1.58
+  title: ""
+  date: 2026-12-26T00:36:25.025Z
+- commits:
     - subject: Update tests/bats digest to 76427d9
       hash: a169e4fce94e469e2d98aad65eda0711c90c03e3
       body: |
